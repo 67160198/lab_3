@@ -184,8 +184,6 @@
         color: #fd2600;
       }
 
-
-      
       /* Footer - Flexbox */
       footer {
         display: flex;
@@ -193,9 +191,9 @@
         justify-content: space-around;
         align-items: flex-start;
         background: #0b2742;
-        color: white;
-        padding: 2rem;
-        margin-top: 3rem;
+        color: rgb(0, 0, 0);
+        padding: 1rem;
+        margin-top: 1rem;
         gap: 2rem;
       }
       .footer-section {
@@ -204,28 +202,54 @@
       }
       .footer-section h4 {
         margin-bottom: 1rem;
-        color: #3498db;
+        color: #2491da;
       }
       .footer-section ul {
         list-style: none;
       }
       .footer-section a {
-        color: #bdc3c7;
+        color: #a39d9d;
         text-decoration: none;
         display: block;
         margin-bottom: 0.5rem;
       }
       .footer-section a:hover {
-        color: #1c91df;
+        color: #026fec;
       }
       .footer-bottom {
         flex: 1 1 100%;
         text-align: center;
         padding-top: 1rem;
-        border-top: 1px solid #3c8ad8;
+        border-top: 1px solid #000000;
         color: #95a5a6;
       }
 
+      /* Responsive */
+      @media (max-width: 768px) {
+        .nav-links {
+          gap: 1rem;
+          font-size: 0.9rem;
+        }
+        .hero h1 {
+          font-size: 2rem;
+        }
+        .main-content {
+          flex-direction: column;
+        }
+        .sidebar {
+          flex: 0 0 100%;
+        }
+        .article-card {
+          flex: 1 1 100%;
+        }
+        footer {
+          flex-direction: column;
+          justify-content: center;
+          align-items: center;
+          text-align: center;
+        }
+      }
+      
     </style>
   </head>
   <body>
